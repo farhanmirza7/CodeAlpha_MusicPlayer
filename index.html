@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aesthetic Player | CodeAlpha</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="music-container" id="music-container">
+        <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500" alt="music-cover" id="cover">
+        </div>
+        
+        <div class="navigation">
+            <h2 id="title">Night City Beats</h2>
+            <div class="progress-container" id="progress-container">
+                <div class="progress" id="progress"></div>
+            </div>
+        </div>
+
+        <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" id="audio"></audio>
+
+        <div class="controls">
+            <button id="prev" class="action-btn"><i class="fas fa-backward"></i></button>
+            <button id="play" class="action-btn action-btn-big">
+                <i class="fas fa-play" id="play-icon"></i>
+            </button>
+            <button id="next" class="action-btn"><i class="fas fa-forward"></i></button>
+        </div>
+
+        <div class="volume-container">
+            <i class="fas fa-volume-down"></i>
+            <input type="range" id="volume" min="0" max="1" step="0.1" value="0.5">
+            <i class="fas fa-volume-up"></i>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* { box-sizing: border-box; }
+body {
+    background: linear-gradient(0deg, #121212 0%, #2c3e50 100%);
+    height: 100vh; display: flex; align-items: center; justify-content: center;
+    font-family: 'Poppins', sans-serif; margin: 0;
+}
+
+.music-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 30px; border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    display: flex; flex-direction: column; align-items: center;
+    padding: 30px; position: relative; width: 350px;
+}
+
+.img-container { position: relative; width: 200px; height: 200px; margin-top: -80px; }
+.img-container img {
+    width: inherit; height: inherit; border-radius: 50%;
+    object-fit: cover; border: 5px solid #fff;
+    animation: rotate 10s linear infinite;
+    animation-play-state: paused;
+}
+
+.music-container.play .img-container img { animation-play-state: running; }
+
+@keyframes rotate { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+.navigation { width: 100%; text-align: center; margin: 20px 0; }
+#title { color: #fff; font-size: 1.2rem; letter-spacing: 1px; }
+
+.progress-container {
+    background: rgba(255, 255, 255, 0.2); border-radius: 5px;
+    cursor: pointer; margin: 15px 0; height: 6px; width: 100%;
+}
+
+.progress {
+    background-color: #1db954; border-radius: 5px;
+    height: 100%; width: 0%; transition: width 0.1s linear;
+}
+
+.controls { display: flex; align-items: center; justify-content: center; gap: 30px; }
+.action-btn {
+    background: transparent; border: 0; color: #fff;
+    font-size: 20px; cursor: pointer; transition: 0.3s;
+}
+.action-btn:hover { color: #1db954; transform: scale(1.1); }
+.action-btn-big { font-size: 40px; }
+
+.volume-container {
+    display: flex; align-items: center; gap: 10px; margin-top: 25px; color: #fff;
+}
+input[type="range"] { accent-color: #1db954; cursor: pointer; }
